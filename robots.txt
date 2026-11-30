@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://batteryfast.github.io/wholesale/sitemap.xml

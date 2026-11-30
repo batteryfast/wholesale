@@ -1,0 +1,62 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f4;color:#2f3437;font:15px/1.65 "Segoe UI",Arial,sans-serif}
+a{color:#166a8c;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.topbar{background:#233b48;color:#e8eef1;font-size:12px;padding:7px 0}
+.topbar a{color:#cfe6f0}
+header{background:#fff;border-bottom:1px solid #e3e0d9;padding:16px 0}
+.brandline{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header img.logo{max-width:330px;height:auto;display:block}
+.shipnote{margin-left:auto;color:#5d6b72;font-size:13px}
+.badge{display:inline-block;margin-top:6px}
+nav{background:#fff;border-bottom:1px solid #e3e0d9}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+nav a{display:block;padding:10px 13px;font-size:14px;color:#344a55}
+nav a:hover{background:#eef4f6;text-decoration:none}
+.crumb{font-size:12px;color:#7a8388;padding:14px 0 0}
+main{padding:18px 0 34px}
+h1{font-size:27px;line-height:1.3;margin:8px 0 14px;color:#243840}
+h2{font-size:20px;margin:26px 0 10px;color:#243840}
+h3{font-size:16px;margin:22px 0 8px;color:#243840}
+p{margin:0 0 14px}
+.lead{font-size:15.5px;color:#3b474d}
+.card{background:#fff;border:1px solid #e6e3dc;border-radius:5px;padding:20px;margin:16px 0}
+.shipbar{background:#eef5f2;border-left:4px solid #4c8b74;padding:10px 14px;margin:14px 0;font-size:14px;color:#2c5a49}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin:18px 0}
+.item{background:#fff;border:1px solid #e6e3dc;border-radius:5px;padding:12px;display:flex;flex-direction:column}
+.item img{width:100%;height:170px;object-fit:contain;background:#fafaf8}
+.item b{font-size:14px;line-height:1.4;margin:10px 0;color:#243840}
+.item .price{color:#b13a2f;font-weight:700;margin-top:auto}
+.detail{display:grid;grid-template-columns:minmax(260px,42%) 1fr;gap:26px;align-items:start}
+.detail .photo{background:#fff;border:1px solid #e6e3dc;border-radius:5px;padding:14px;text-align:center}
+.detail .photo img{max-width:100%;max-height:430px;object-fit:contain}
+.pricebox{font-size:21px;color:#b13a2f;font-weight:700;margin:12px 0}
+.was{color:#8a9296;text-decoration:line-through;font-size:15px;font-weight:400;margin-left:8px}
+.paypal{background:#f6f8fa;border:1px solid #dde5ea;border-radius:5px;padding:15px;margin:16px 0}
+.paypal label{display:block;font-size:13px;margin-bottom:6px}
+.paypal input[type=text]{padding:7px 9px;width:230px;max-width:100%;border:1px solid #ccd4d9;border-radius:3px}
+.paypal img.btn{margin-top:12px;max-width:100%}
+.spec{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+.spec th,.spec td{border:1px solid #e0ddd6;padding:8px 10px;text-align:left}
+.spec th{background:#eef2f4;color:#2c4653;width:32%}
+ul.tight{margin:8px 0 14px;padding-left:20px}
+ul.tight li{margin-bottom:5px}
+footer{background:#233b48;color:#dce6ea;padding:24px 0 30px;font-size:13px}
+footer a{color:#bcdcea}
+footer p{margin:5px 0}
+.related{margin-top:26px}
+.warehousebar{background:#f1ece2;border-bottom:1px solid #ddd2bd;color:#5b4a37;font-size:13px;padding:9px 0}
+.warehousebar .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.warehousebar strong{color:#3d3024;font-size:13.5px}
+.trustpair{background:#fff;border:1px solid #e6e3dc;border-radius:5px;padding:14px 18px;margin:18px 0}
+.trustpair p{font-size:13px;color:#5d6b72;margin:0 0 10px}
+.trustimgs{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.trustimgs img{height:auto;max-width:100%;border:0}
+.warehousecard{display:grid;grid-template-columns:minmax(240px,45%) 1fr;gap:22px;align-items:center}
+.warehousecard img{width:100%;height:auto;border-radius:4px;display:block}
+.warehousecard p:last-child{margin-bottom:0}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.imagecap{font-size:12px;color:#7a8388;margin:8px 0 0}
+@media(max-width:720px){.detail{grid-template-columns:1fr}nav ul{gap:0}.shipnote{margin-left:0}.warehousecard,.contactgrid{grid-template-columns:1fr}}
